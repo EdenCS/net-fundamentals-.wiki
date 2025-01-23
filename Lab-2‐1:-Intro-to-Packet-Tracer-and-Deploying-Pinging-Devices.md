@@ -1,0 +1,5 @@
+-created a LAN on packet tracer setting up pc's to switches then using command prompt to ping pc1 using pc0 
+-things to remember put ip's in config 
+   - command prompt in desktop
+   - bottom left has devices like switches and pc's 
+-No problems although the PC numbers not being the same for the text on top and on the bottom was confusing I should put them in the correct spot next time
