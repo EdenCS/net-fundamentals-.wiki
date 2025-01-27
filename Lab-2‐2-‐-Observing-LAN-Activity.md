@@ -1,0 +1,4 @@
+- Pinged default gateway and recorded responses and requests via Wireshark and used the information gathered to view mac addresses. 
+- Wireshark sorting tool will be important later. 
+- I couldn't figure out why I could not do the lab on my personal computer I used the lab computer with no issue. 
+- default gateway 192.168.1.250
