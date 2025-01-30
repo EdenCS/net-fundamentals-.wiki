@@ -1,0 +1,5 @@
+-Was a lab about ARP packets understanding how they work and what they do
+- arp -d 
+- arp -a 
+- I didn't run into many problems except trying to ping the person next to me and at the beginning, I was overthinking the ARP packets 
+- No the google mac address is not discernable due to not being on the google LAN the request and reply is a broadcast trying to find where the packets need to go and the response is the target mac address. 
