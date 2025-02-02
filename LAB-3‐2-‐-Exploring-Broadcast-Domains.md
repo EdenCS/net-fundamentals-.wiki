@@ -1,0 +1,7 @@
+-Pinged 8.8.8.8 and pc's within my LAN looking at the MAC addresses source and destination. 
+-firewall on VM can stop the pings from being received 
+-Pinging the other PC and writing down all the MAC Addresses took awhile fixed by stopping the firewall
+-Make sure you understand ARP
+    -Address Resolution Protocol both broadcast and reply
+-Make sure you know how to capture a packet and how to look through network traffic. 
+   -Filters on wireshark are your best friend 
