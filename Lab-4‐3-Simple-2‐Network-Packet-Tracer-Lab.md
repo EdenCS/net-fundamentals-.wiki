@@ -1,1 +1,9 @@
-- Connecting 2 LANS via a router 
+- Connecting a server and a laptop together using 2 switches and a router 
+- Simulation mode bottom right shows the packets that are being sent from one computer to the next if something goes wrong it helps me see where things are going wrong 
+-  From Router: Config Tab: Save NVRAM
+- From Router: Got to "Physical Tab" and use power button to turn off router. 
+- Power back on by clicking the button again
+- Use Fast Forward button to get links back
+- Check router to make sure Interface IP's are still there
+- The letter on the 2nd row of thing the second from the end lets me send packets without needing to ping which is a very useful tip as well as copying and pasting the addresses which seems simple but it is super helpful
+- My Ip addresses didn't match the ones on the router at first using the simulation mode helped me see that 
