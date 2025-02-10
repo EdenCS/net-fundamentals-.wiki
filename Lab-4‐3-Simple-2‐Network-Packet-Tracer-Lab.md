@@ -5,5 +5,5 @@
 - Power back on by clicking the button again
 - Use Fast Forward button to get links back
 - Check router to make sure Interface IP's are still there
-- The letter on the 2nd row of thing the second from the end lets me send packets without needing to ping which is a very useful tip as well as copying and pasting the addresses which seems simple but it is super helpful
+- The letter on the 2nd row of thing the second from the end lets me send packets without needing to ping which is a very useful tip as well as copying and pasting the addresses which seems simple but it is super helpful fast forward button on the bottom left which moves time forward and checking to make sure we can ping the router or default gateway before trying to move forward 
 - My Ip addresses didn't match the ones on the router at first using the simulation mode helped me see that 
