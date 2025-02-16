@@ -1,0 +1,3 @@
+- The lab had us building a network and setting up a packet sniffer to capture packets being sent over a network 
+- https://www.youtube.com/watch?v=gsCSKQAVT2MWireshark the video was useful for setting up the packet sniffer and understanding the data received from it. it also strengthened my knowledge of how hubs and switches work as well as packet sniffers.  
+- creating the IP's and default gateways was initially difficult but looking at prior assignments and looking up some videos to help this one was nice https://www.youtube.com/watch?v=TqWLJMt1dtQ
