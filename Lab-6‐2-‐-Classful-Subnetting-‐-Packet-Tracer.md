@@ -1,0 +1,3 @@
+- In this lab, we created 3 different subnets and linked them via serial cables from 2 different routers into 1 router
+- The video was extremely helpful https://drive.google.com/file/d/15adaXaKvXGiJ-XzcvJSOEt4ei-ykf8yp/view The IP addresses and subnet setup was made so much easier due to this video
+- At first I tried doing this without watching the video as a challenge as the LANS were easy to set up I just had problems connecting the subnets together. I assume I had some problem with the IP addresses connected to the routers and my default gateways I fixed this by restarting and following the video which made it so much easier. I thought that using a /27 was different and more interesting than just using a /24 like we have been until now 
