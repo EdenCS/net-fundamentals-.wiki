@@ -1,5 +1,5 @@
 - This lab was all about creating Subnets with multiple subnet masks ranging from /21 to /30 
--RIP V2 Was important and wasnt sure how to set it up I looked it up and this link was helpful (https://study-ccna.com/configuring-ripv2/)
+- RIP V2 Was important and wasnt sure how to set it up I looked it up and this link was helpful (https://study-ccna.com/configuring-ripv2/)
 Commands that were helpful 
 -  enabling RIP by using the router rip global configuration command
 - instructing the router to use RIPv2 by typing the version 2 command
