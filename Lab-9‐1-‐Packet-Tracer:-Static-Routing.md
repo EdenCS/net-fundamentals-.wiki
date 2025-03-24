@@ -1,4 +1,4 @@
-Router(config)# ip route [destination_network] [subnet_mask] [next-hop_IP | exit_interface] 
+Router(config)# ip route [destination_network] [subnet_mask] [next-hop_IP] 
 destination_network: (The subnet you want to reach (e.g., 192.168.20.0).
 
 subnet_mask: The mask of the destination network (e.g., 255.255.255.0 or /24).
